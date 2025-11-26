@@ -72,35 +72,26 @@ Overall, this system achieves a clear and extensible chain effect system by sepa
 
 Based on the modular composition of the game, I've organised the entire file structure in a completely modular fashion. This architecture reflects the system-based design philosophy and ensures clear separation of concerns throughout the project.
 
-
+![03a99f1c0b5f9b05e63bb2484207eded](https://git.arts.ac.uk/user-attachments/assets/e4720b6a-ae90-41ea-a0fb-3a9b444b2124)
 
 Project Structure Overview:
 
 ```
 Assets/
 ├── Scripts/
-│   ├── Creators/          # Object creation and factory patterns
-│   ├── Data/              # ScriptableObjects and data containers
-│   ├── Effects/           # Visual and gameplay effects
-│   ├── Extensions/        # Utility extensions and helper methods
-│   ├── GameActions/       # All GameAction implementations
-│   ├── General/
-│   │   ├── ActionSystem/  # Core action-reaction system
-│   │   ├── Controller/    # Game flow controllers
-│   │   └── Util/          # General utilities
-│   ├── Models/            # Data models and business logic
-│   ├── NPC/
-│   │   ├── Dialogue/      # Dialogue system components
-│   │   └── System/        # NPC behaviour systems
-│   ├── Systems/           # All game systems (Card, Mana, Turn, etc.)
-│   ├── UI/
-│   │   └── Views/         # UI components and views
-│   └── Data/              # Additional data management
-├── Cards/                 # Card assets and resources
-├── Lots/                  # Auction lot assets
-└── Media/                 # Audio, textures, and other media
-    ├── Cards/
-    └── Lots/
+│   ├── Creators/          # Object Creators
+│   ├── Data/              # Data definition files
+│   ├── Effects/           # Game effect implementations
+│   ├── Extensions/        # Extension methods like random list drawing
+│   ├── GameActions/       # All game action implementations
+│   ├── General/           # Core action-reaction system
+│   ├── Models/            # Data models
+│   ├── NPC/               # All NPC-related content
+│   ├── Systems/           # All game systems
+│   ├── UI/                # UI components
+│   └── Views/             # GameObjects
+├── Data/                  # Datas
+└── Media/                 # Art resources
 ```
 
 The MainScene follows the same modular principle:
@@ -147,4 +138,4 @@ MainScene
     └── PlayerModel
 ```
 
-This modular structure perfectly complements the ActionSystem architecture. Each system operates independently while communicating through GameActions, creating a clean, maintainable codebase where new features can be added without disrupting existing functionality. The clear separation between data (GameActions), logic (Systems), and presentation (Views) ensures that the game remains extensible and bug-resistant as it grows in complexity.
+Each system operates independently while communicating through `GameActions`, creating a clean, maintainable codebase where new features can be added without disrupting existing functionality.
