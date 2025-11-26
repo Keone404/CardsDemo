@@ -1,77 +1,40 @@
-## Project devolopment
+## Background
 
-### Background
-从小我就非常喜欢玩游戏。对我来说，游戏不仅是一种娱乐方式，更像是一种能够进入另一个世界的体验。我一直希望能在游戏中遇到更“聪明”、更“像活人”的NPC（非玩家角色）——他们能理解我的行为、回应我的情绪，让我真正沉浸在那个幻想的世界中。
+Ever since I was a child, I've been particularly fond of video games. To me, they were never just a way to pass the time, but more like a gateway to another world. I always hoped to encounter "smarter," more human-like NPCs in these worlds – characters who could understand my actions, respond to my emotions, and make me truly believe in that world's existence, allowing me to comfortably escape into it.
 
-然而，现实中的游戏NPC往往显得呆板而有限。大多数NPC只是站在原地、重复预设的对白和动作，即使是像《荒野大镖客2》这样以“开放世界”和高自由度著称的作品，其NPC行为与对话最终也都有边界。当我逐渐意识到这一点——意识到我所面对的是由算法和脚本决定的有限系统——那种“沉浸感破裂”的瞬间让我强烈地感受到：我并不是生活在那个世界中，而只是面对一组预先设计好的反应。那种失落感让我开始思考，真正“活着”的NPC应该是什么样的。
+But NPCs in reality have always been a bit of a let-down. Most are like set pieces, standing in place repeating the same few lines and animations. Even in acclaimed "open-world" masterpieces like *Red Dead Redemption 2*, if you play long enough, you realise the NPCs' behaviours and dialogues ultimately have boundaries. The moment I realised I wasn't interacting with a living person but a collection of pre-set scripts – that sense of immersion just shattered. It made me start thinking: what *should* a truly "living" NPC be like?
 
-过去十年间，从R星（Rockstar Games）到贝塞斯达（Bethesda），再到CD Projekt与拉瑞安（Larian Studios）等游戏公司，都在尝试创造更自由、更具互动性的NPC。他们通过增加分支剧情与脚本复杂度来拓展玩家的选择范围，这些努力无疑推动了游戏叙事的发展。但无论分支写得多么庞大，本质上仍然是“预言式”的设计——开发者提前假设玩家的行为，并为之编写对应的反馈。这种方法终究无法突破“有限边界”的本质，只能不断把那道边界推得更远。
+Over the past decade, studios from Rockstar to Bethesda, to CD Projekt and Larian, have all strived to create more free-form NPCs. By writing more branching narratives and complex scripts to offer players more choices, these efforts have undoubtedly enriched game storytelling. But ultimately, this remains "predictive" design – developers must anticipate what players might do and write corresponding reactions in advance. No matter how much this method is refined, it cannot overcome its inherently "finite" nature; it merely pushes the boundary a bit further.
 
-直到近年来AI技术的迅速发展，让我再次看到了希望。去年，NVIDIA展示了名为 AI NPC Demo 的项目，其中的NPC不仅能通过语言模型进行对话，更能根据玩家的语言输入实时改变行为与态度。这种由AI驱动的行为生成机制，比起单纯的文本回应更接近“生命”的表现形式。那一刻我感到震撼，也意识到：我儿时的梦想——与“真正活着”的NPC互动——或许正在逐步成为现实。
+It wasn't until the recent rapid development of AI technology that I found renewed hope. When I saw NVIDIA's AI NPC demo last year, I was genuinely stunned. The NPCs could not only converse via a language model but also change their behaviour and attitudes in real-time based on what the player said. This kind of AI-driven behaviour generation felt much closer to being "alive" than simple text responses. At that moment, I felt that my childhood dream of interacting with "truly living" NPCs might actually be within reach.
 
-当越来越多的人在讨论“当那一天到来时，游戏世界会变成什么样”，我也开始思考另一个问题：如果玩家真的能与AI驱动的NPC互动，他们的感受会发生怎样的变化？
+![Screenshot 2025-11-26 155948](https://git.arts.ac.uk/user-attachments/assets/1249a630-2909-4468-a28a-7fb35b0f7057)
+(In this video, the NPC doesn't just chat with the influencer; it genuinely acts like a restaurant waitor, preparing corresponding dishes based on the order!)
 
-### Research Questions
-本项目并不旨在实现一个完全由AI驱动的NPC系统——这显然超出了我的个人能力范围，甚至超出了当前游戏技术的实际可行性。我计划通过文本脚本与游戏规则设计，构建一个让玩家在游戏过程中几乎所有行为都能获得反馈的“全反馈式互动”系统。
+While everyone discusses "what will happen to game worlds when that day finally comes," I started thinking about another question: before that day arrives, I want to know what my feelings would be in such a world?
 
-这一结构将作为实验框架，用以观察和分析玩家在与“类AI NPC”互动时的行为与心理反应，并探索人工智能驱动的NPC在游戏中对玩家体验的影响。研究将特别关注以下问题：
+### Research Exploration
 
-- 当NPC对玩家的所有操作都有回应时，玩家的沉浸感是否会增强？
-- 当NPC能够“理解”玩家的意图并给予帮助时，玩家对NPC的信任感是否会提高？
-- 敌对NPC的行为模式是否会影响玩家的情绪反应？
-- 伙伴型NPC在给予提示时是否会影响玩家的学习与满意度？
+I want to explore the impact of intelligent NPC behaviour on player experience through this project. But honestly, fully AI-driven NPC systems are still quite technically challenging. I've seen videos on YouTube where people integrated LLMs into NPCs in *The Elder Scrolls V: Skyrim*, allowing players to have generative conversations with them – indeed, after ChatGPT's release, many modders tried embedding AI into their favourite games. But after looking into their development processes, I realised that with my financial and hardware constraints, undertaking a similar project as a research platform simply wasn't feasible. I felt quite lost during that period.
 
-基于这些研究问题，本项目的主要目标如下：
-- 设计与实现一个基于Unity的实验型游戏原型，构建可控的NPC互动情境；
-- 模拟AI驱动NPC行为，通过脚本系统实现“高响应度”的互动体验；
-- 观察与收集玩家反馈，分析NPC响应方式对玩家信任、归因和沉浸感的影响；
-- 反思AI技术在游戏设计中的伦理与叙事潜力，为未来AI游戏交互设计提供参考。
+Fortunately, after several weeks of literature review, I found a viable approach.
 
-### Literature and Precedent Review
-玩家与NPC之间的互动，长期以来始终是游戏设计与学术研究的核心议题。从脚本化角色到人工智能对话系统，整个行业持续突破响应能力和自主性的边界。
+During the first few weeks, I immersed myself in various academic papers and game design documents, trying to understand the current state of the field. While reading the technical documentation for the *Façade* project, a statemen suddenly struck a chord:
 
-在学术研究领域，Façade（Mateas & Stern, 2003）代表了引入人工智能驱动的交互式叙事的开创性尝试。该系统运用自然语言理解与行为规划技术，使非玩家角色（NPC）能够对玩家输入实时生成情感反应——这堪称“基于行为的叙事”的早期形态。其后，《AI地牢》（Nick Walton, 2019）运用大型语言模型（LLMs）拓展了这一理念，实现了开放式文本交互，但角色仍缺乏实体化特征，未能提供空间沉浸感。
+```
+"True interactive storytelling requires characters that can understand and respond to the player's emotional state."
+```
 
-在商业游戏设计中，《荒野大镖客2》（Rockstar Games, 2018）与《赛博朋克2077》（CD Projekt, 2020）通过庞大的对话树与系统化世界构建，模拟出类人社交动态。尽管技术精妙，这些NPC的行为仍受限于预设脚本框架。而近期问世的《博德之门3》（Larian Studios, 2023）则将反应式对话与自发决策系统相结合，进一步拓展了玩家的主动性与情感沉浸感。
+It dawned on me that NPC "intelligence" isn't just about behavioural complexity; more importantly, it's about the ability to perceive and respond to the player's emotional state. I had been stuck in a mindset that demanded NPCs become truly intelligent, but perhaps I could create a lightweight NPC, still scripted, but controlled by an extensive library of conditional responses, much like in *Red Dead Redemption 2*, making this complex scripted NPC *behave* as if it were AI-driven. As long as this "AI-like NPC" could create a noticeable difference in player experience compared to another simply crafted NPC, I could conduct this research.
 
-在传统游戏设计之外，Ninvidia Ace的AI NPC演示（NVIDIA, 2023）展示了具备实时情境感知能力的AI驱动NPC，它们能通过语音和行为进行交互。这种从固定脚本到自适应数据驱动响应的转变，直接启发了本项目的开发思路。
+Next, I carefully analysed the technical details of NVIDIA's AI NPC demo. These NPCs could not only hold conversations but also interact genuinely through speech and behaviour, achieving a shift from fixed scripts to adaptive, data-driven responses. This made me start thinking about how to simulate this "adaptive response" using a scripted system within current technical constraints. I then discovered that Larian Studios employed a layered response mechanism – NPCs not only react to the player's direct commands but also adjust their current behaviour based on past interaction history. This design philosophy showed me the possibility of achieving "intelligence-like" responses under limited technical conditions. This concept seems like common sense – "Of course intelligent NPCs should be capable of this?!" But thinking back, even ChatGPT's performance in maintaining context during conversations is often unsatisfactory. Enabling NPCs to incorporate context would definitely be my entry point for creating "AI-like" NPCs using scripts.
 
-CD Projekt (2020) Cyberpunk 2077 [video game]. Warsaw: CD Projekt.
+Through this research, I gradually clarified my direction: rather than pursuing fully autonomous AI NPCs, which remains technically very challenging, I should focus on designing a response system that creates the "illusion of intelligence." As demonstrated by Walton in *AI Dungeon*, sometimes appropriate technical constraints can spark more creative design solutions.
 
-Larian Studios (2023) Baldur’s Gate 3 [video game]. Ghent: Larian Studios.
+Based on these findings, I began constructing my research framework. I decided to use a comparative experiment method, having the same group of players experience both traditional scripted NPCs and AI-like NPCs, aiming to investigate through quantitative data and qualitative analysis:
 
-Mateas, M. and Stern, A. (2003) Façade [interactive drama]. Available at: https://www.interactivestory.net/
+- First, how does an NPC's responsiveness affect player immersion? Are players more likely to become invested in the game world if responses are more timely and contextually fitting?
+- Second, how does the NPC's display of "understanding" affect trust building? When an NPC seems to "grasp" the player's intent, are players more willing to rely on them?
+- Third, does the impact of intelligent behaviour on player experience differ based on NPC type (e.g., hostile, ally)?
 
-NVIDIA (2023) AI NPC Demo [video demonstration]. Available at: https://www.nvidia.com/en-us/omniverse/ai-npc/
-
-Rockstar Games (2018) Red Dead Redemption 2 [video game]. Rockstar San Diego: Rockstar Games.
-
-Walton, N. (2019) AI Dungeon [interactive text adventure]. Latitude.io.
-
-### Research Design
-本项目采用基于实践的研究方法（practice-based research），结合游戏原型制作、玩家观察与质性分析，探讨AI驱动NPC行为对玩家体验的影响。研究并不旨在构建真正的AI系统，而是通过脚本模拟“AI式响应”，创建一个让玩家几乎所有行为都能得到反馈的可玩场景。
-
-#### 研究设计：
-- 对照组（Scripted NPC）： 使用固定对话树和预设事件反应。
-- 实验组（AI-like NPC）： 使用条件逻辑与状态机模拟AI理解，动态调整反应。
-每位玩家将分别体验两种条件，游戏后填写简短问卷，评价沉浸感、信任感与情绪投入。
-
-#### 数据收集：
-- 量化数据：Likert量表问卷评分
-- 质性数据：访谈或文字反馈
-- 行为数据：游戏日志记录玩家行为模式
-
-#### 实施工具：
-Unity 2022.3 URP，C# 语言与自定义脚本系统，数据记录与外部问卷整合
-
-#### 评估方式：
-数据将通过描述性统计和主题分析两种方法进行分析。脚本化NPC与AI化NPC的对比研究将揭示响应性如何影响玩家信任度、沉浸感及情感投入。
-
-### Expected Outcomes
-本项目预期将产出以下成果：
-- Unity游戏原型 —— 含两种NPC模式（脚本式与AI模拟式），可供对比实验；
-- 实验数据与分析结果 —— 展示NPC响应度如何影响玩家沉浸感与信任；
-- 设计反思报告 —— 探讨AI技术对游戏叙事节奏与情感表达的重塑；
-- 项目文档与反馈记录 —— 包含玩家问卷、日志与迭代笔记；
-
-
+This research process made me understand that what matters isn't how advanced the technology is, but how to make players feel the NPC's "aliveness" through clever design. "The best NPCs aren't the smartest ones; they are the ones that feel most real to the player."
