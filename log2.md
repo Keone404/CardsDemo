@@ -1,4 +1,4 @@
-## Art Style & UI Design
+## Gamedesign & Cards Architect
 
 This part was actually started after I had mostly finished the game framework. For the game framework part, you can refer to the next two logs.
 
@@ -45,7 +45,10 @@ Bidders a two-player card game played over 8 rounds of sealed bidding. Each roun
 After 8 rounds, the player with the **highest total value score** wins.
 ```
 
-To be honest, I haven't had any real-life auction bidding experiences. With the help of an LLM, I brainstormed a large number of auction-related terms. I planned to turn these terms into cards and create some effects based on the literal meaning of the terms. After all, my goal isn't to create a super fun, hit game; it's enough if this game can engage players for a few rounds to complete my research.
+To be honest, I haven't had any real-life auction bidding experiences. With the help of an LLM, I brainstormed a large number of auction-related terms. I turned these terms into cards and create some effects based on the literal meaning of the terms. After all, my goal isn't to create a super fun, hit game; it's enough if this game can engage players for a few rounds to complete my research.
+
+All cards and their effects:
+[CardsDesign.xlsx](https://git.arts.ac.uk/user-attachments/files/442/CardsDesign.xlsx)
 
 ### Card Architecture
 
