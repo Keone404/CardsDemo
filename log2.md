@@ -1,4 +1,4 @@
-## Art Style & UI Design
+## Gamedesign & Cards Architect
 
 This part was actually started after I had mostly finished the game framework. For the game framework part, you can refer to the next two logs.
 
