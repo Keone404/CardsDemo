@@ -1,26 +1,30 @@
 ## Art Style & UI Design
 
-在经过数周的开发后，游戏已经基本完成了玩法搭建，在开始编写npc前，我需要先完成美术设计以及资产制作，因为现在游戏里的所有元素除了文字什么都没有，视觉效果相当原始。
+After several weeks of development, the core gameplay framework was largely complete. Before beginning NPC programming, I needed to address the art direction and asset creation, as the current game elements consisted solely of text, resulting in a rather primitive visual experience.
 
-这里必须声明：该游戏开发过程中使用的所有美术资源都非完全原创，它们是我通过AI工具生成的图像。我使用的关键词包括："复古像素游戏风格"、"暖色调"、"昏暗"以及具体物品的描述。因此这篇日志除了记录设计过程外，也作为一个AI生成内容的使用声明。
+It must be stated that all artwork used during this game's development is not entirely original; the sprites were generated through AI tools. My prompts included terms like "vintage pixel art game style", "warm colour palette", "dimly lit", along with descriptions of specific items. Therefore, this log entry also serves as a declaration regarding the use of AI-generated content, in addition to documenting the design process.
 
-### 风格定位：向Flash游戏时代致敬
+### Style Direction: A Nod to the Flash Game Era
 
-在开发初期，我脑海中就浮现出一些特定的视觉画面。可能是因为在开发过程中不断妥协选择简单的实现方式，让我始终联想到二十年前的古早Flash网页小游戏。这些游戏给我的印象是低像素、粗糙，但充满怀旧的经典感。正是这种印象促使我选择了当前的视觉风格。
+From the early stages of development, certain visual aesthetics formed in my mind. Perhaps due to continually opting for simpler implementations during development, I kept recalling those early Flash-based web games from two decades ago. My impression of those games is one of low-resolution, rough graphics, yet brimming with a nostalgic, classic feel. It was this impression that guided me towards the current visual style.
 
 ![4e9fcefe0112a658bd9cb4ea5aff3b72](https://git.arts.ac.uk/user-attachments/assets/34d83a37-4dcc-40fb-b26b-de8d0624e2d9)
 
-这里是卡面图像和其他界面元素展示：
+Here are the card face images and other interface elements:
 
 ![Screenshot 2025-11-26 102452](https://git.arts.ac.uk/user-attachments/assets/60d17682-c11f-4e78-ae70-821ed5fc479f)
 ![Screenshot 2025-11-26 190020](https://git.arts.ac.uk/user-attachments/assets/2e5fa655-ce6b-4967-9fd5-9a3e7585d8dd)
 
-在UI设计阶段，我首先绘制了整体UI草图
+During the UI design phase, I first sketched an overall UI layout:
 
 ![8474627749a02dea1b63a09a11264f99](https://git.arts.ac.uk/user-attachments/assets/a749a701-0f8e-48c8-ad88-09071fb0214d)
 
-草图的内容大致是，画面正中偏上是展示拍品的舞台，画面右侧居中的位置有一张桌子，上面放着金币和获得拍品价值，右上角有一个窗口，负责展示游戏信息，而敌人和助手都挤在左边，上面是敌人，而左下的角落里像大多数mmorpg游戏一样是助手的说话气泡。然而，在实现过程中，我意识到这种布局虽然富有游戏感，但可能不符合UI设计的基本原则——信息的清晰呈现和易读性。经过多次调整，最终形成了现在的布局：
+The sketch roughly outlined the following: a stage for displaying the auction lot centred towards the top of the screen, a table in the centre-right position holding coins and acquired lot values, a window in the top-right corner responsible for displaying game information, and the enemy and assistant characters grouped on the left – the enemy at the top and the assistant's speech bubble in the bottom-left corner, reminiscent of most MMORPG games. However, during implementation, I realised that while this layout had a distinct game-like feel, it might not adhere to the fundamental principles of UI design – clear and legible information presentation. After several adjustments, the final layout was formed:
 
 ![Screenshot 2025-11-26 100026](https://git.arts.ac.uk/user-attachments/assets/5ea31ea1-eb65-4788-b082-1c85beb04ebe)
 
-如展示的最终UI，在下方是手牌区域，左侧仍然是敌人的区域，但是一些数据（敌人的情况，玩家剩余的行动力，游戏情况等）也放置在了这里，而右侧只剩下了玩家资金，助手和下一轮的按钮。这样的布局肯定不是最优解，但也是能完美完成任务的样子。
+As shown in the final UI, the card hand area is located at the bottom. The left side remains the enemy's area, but some data – the enemy's status, the player's remaining action points, game status, etc. – has also been placed here. The right side now only contains the player's funds, the assistant, and the 'Next Round' button. This layout is certainly not the optimal solution, but it suffices perfectly well for the task at hand.
+
+### LLM Declaration
+
+Throughout the research process, LLMs were employed strictly as auxiliary tools under the author's close supervision. During the development phase, LLMs assisted in code debugging and generated pixel art visual assets through text prompts to ensure aesthetic consistency. In the data analysis stage, they supported the creation of statistical analysis scripts and data visualization scripts. During thesis composition, LLMs were utilized for initial draft translation and subsequent refinement of English grammar and academic writing style for English is not my first language. The core academic contributions – including research conception, research design, prototype implementation, data interpretation, scholarly argumentation, logs and essay writting and all other substantive work – remain the original contributions of the author.
