@@ -30,12 +30,9 @@ The IEQ Immersion Scale utilised established immersion metrics to quantify subje
 - **Focused Attention**: Degree of player concentration, 0 being difficult to focus, 5 being highly focused
 - **Temporal Distortion**: Illusion of time passage, 0 being time dragging, 5 being time passing quickly
 - **Emotional Engagement**: Intensity of emotional response to game events, 0 being indifferent, 5 being excellent experience
-- **智能感知**:参与者认为NPC有多聪明，0没觉得聪明，5非常聪明
-- **低预测性**:参与者能否预测NPC的行为,0一眼看船，5难以预料
-- **紧张压力**:感到多大的竞争压力,0轻松体验，5汗流浃背
-- 
-- 
-
+- **Perceived Intelligence**: How intelligent participants believe the NPC to be, 0 being not intelligent at all, 5 being highly intelligent
+- **Low Predictability**: How predictable participants find the NPC's behaviour, 0 being highly predictable, 5 being highly unpredictable
+- **Competitive Pressure**: Degree of competitive pressure experienced, 0 being relaxed experience, 5 being intense pressure
  
 Semi-structured interviews directly addressed specific research questions through guided conversation.
 
