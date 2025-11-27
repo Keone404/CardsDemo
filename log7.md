@@ -33,6 +33,6 @@ The IEQ Immersion Scale utilised established immersion metrics to quantify subje
 
 Semi-structured interviews directly addressed specific research questions through guided conversation.
 
-Specific data and interview results can be viewed on GitHub, with analysis conclusions presented in the paper – I won't elaborate further here.
+Specific data and interview results can be viewed on this GitHub, with analysis conclusions presented in the paper – I won't elaborate further here.
 
 Overall, the experiment proceeded quite smoothly, though it certainly had limitations: the small sample size restricted statistical power, but as exploratory research, it still yielded positive outcomes. Through this experiment, I could finally answer that initial question: scripted simulations of intelligent behaviour can indeed create vivid, perceptive NPC impressions in players' minds, which directly translate into deeper immersion, stronger strategic interaction, and richer emotional experiences.
