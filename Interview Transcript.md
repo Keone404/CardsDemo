@@ -8,7 +8,7 @@ Q1: Please describe your overall impression of the NPCs.
 
 Q2: Did you feel the NPCs' behaviour was fixed, or did it change based on your actions?
 
-*   **P01:** "Clearly it was dynamically adjusting. I tested it a bit – the normal NPC would burn through all its money in the first few rounds, and the coins it got back from cards later just weren't enough to compete with me. But the AI-like NPC suddenly seemed to know how to play; it would fight me for the expensive lots and also conserve funds when cheaper ones came up."
+*   **P01:** "Clearly it was dynamically adjusting. I tested it a bit – the normal NPC would burn through all its coins in the first few rounds, and the coins it got back from cards later just weren't enough to compete with me. But the AI-like NPC suddenly seemed to know how to play; it would fight me for the expensive lots and also conserve funds when cheaper ones came up."
 *   **P02:** "It probably changed based on my situation. Especially when I was low on funds, both NPCs reacted quite noticeably – the opponent kept taunting me, and the assistant was telling me to find a way to use my cards."
 *   **P03:** "Clearly it changed based on what I did. In the first few rounds I wasn't bidding very aggressively, and it said I wasn't participating in the game, then took the chance to win a few rounds itself. That sort of targeting was quite fun."
 
