@@ -17,7 +17,7 @@ The experiment employed a between-subjects design, where each participant experi
 
 **Scripted Helper** - S-H; **Scripted Opponent** - S-O; **AI-like Helper** - A-H; **AI-like Opponent** - A-O
 
-I collected three types of data to form a reasonably complete chain of evidence.
+I collected four types of data to form a reasonably complete chain of evidence.
 
 Background behavioural data extracted through game scripts provided objective behavioural metrics during gameplay, including:
 
@@ -30,6 +30,9 @@ The IEQ Immersion Scale utilised established immersion metrics to quantify subje
 - **Focused Attention**: Degree of player concentration, 0 being difficult to focus, 5 being highly focused
 - **Temporal Distortion**: Illusion of time passage, 0 being time dragging, 5 being time passing quickly
 - **Emotional Engagement**: Intensity of emotional response to game events, 0 being indifferent, 5 being excellent experience
+
+Behavior indicator data and IEQ share the same source, but IEQ is used to measure players' subjective sense of immersion, while behavior indicators assess players' subjective perceptions of the NPC.
+
 - **Perceived Intelligence**: How intelligent participants believe the NPC to be, 0 being not intelligent at all, 5 being highly intelligent
 - **Low Predictability**: How predictable participants find the NPC's behaviour, 0 being highly predictable, 5 being highly unpredictable
 - **Competitive Pressure**: Degree of competitive pressure experienced, 0 being relaxed experience, 5 being intense pressure
